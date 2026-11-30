@@ -47,7 +47,7 @@
     <message>
         <location filename="../src/commandwizard.cpp" line="196"/>
         <source>Execute program</source>
-        <translation type="unfinished"></translation>
+        <translation>Kör program</translation>
     </message>
     <message>
         <location filename="../src/commandwizard.cpp" line="198"/>
@@ -87,7 +87,7 @@
     <message>
         <location filename="../src/commandwizard.cpp" line="200"/>
         <source>Play a sound</source>
-        <translation type="unfinished"></translation>
+        <translation>Spela upp ett ljud</translation>
     </message>
 </context>
 <context>
@@ -95,7 +95,7 @@
     <message>
         <location filename="../src/commandwizard.cpp" line="85"/>
         <source>Add command</source>
-        <translation type="unfinished"></translation>
+        <translation>Lägg till kommando</translation>
     </message>
     <message>
         <location filename="../src/commandwizard.cpp" line="86"/>
@@ -105,7 +105,7 @@
     <message>
         <location filename="../src/commandwizard.cpp" line="88"/>
         <source>Listen</source>
-        <translation type="unfinished"></translation>
+        <translation>Lyssna</translation>
     </message>
 </context>
 <context>
@@ -113,7 +113,7 @@
     <message>
         <location filename="../src/commandwizard.cpp" line="351"/>
         <source>Add command</source>
-        <translation type="unfinished"></translation>
+        <translation>Lägg till kommando</translation>
     </message>
 </context>
 <context>
